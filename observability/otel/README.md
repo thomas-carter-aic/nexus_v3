@@ -1,0 +1,3 @@
+# otel
+
+OpenTelemetry collector configs.

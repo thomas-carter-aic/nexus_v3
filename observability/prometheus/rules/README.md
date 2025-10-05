@@ -1,0 +1,3 @@
+# rules
+
+Prometheus alert rules.
